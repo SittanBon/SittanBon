@@ -6,19 +6,27 @@
 
 I turn emerging technology into practical solutions people want to use. My work connects **AI implementation, process automation, product thinking and human adoption**: finding the right problem, proving an approach with evidence, and making it part of everyday work. Based in Munich.
 
-**[Explore my portfolio](https://sittanbon.github.io/)** | **[View my journey and CV](https://sittanbon.github.io/journey.html)** | **[Connect on LinkedIn](https://www.linkedin.com/in/sittan-charoensuwan/)**
+**[Explore my portfolio](https://sittanbon.github.io/)** | **[Download my one-page CV (PDF)](https://sittanbon.github.io/Sittan_Charoensuwan_AI_Implementation_One_Page_CV.pdf)** | **[View my journey](https://sittanbon.github.io/journey.html)** | **[Connect on LinkedIn](https://www.linkedin.com/in/sittan-charoensuwan/)**
 
 ---
 
 ### Technical skills in practice
 
-**n8n | LLM APIs (OpenAI, Anthropic, Gemini) | AI agents | MCP | Python | SQL | React | React Native | Expo | TypeScript | JavaScript | Node.js | Express | SQLite | REST APIs | accessible interfaces | testing**
+**n8n | LLM APIs (OpenAI, Anthropic, Gemini) | AI agents with tools and guardrails | MCP | IoT (Shelly, WiZ, Govee) | Supabase / PostgreSQL | Python | SQL | React | React Native | Expo | TypeScript | JavaScript | Node.js | Express | SQLite | REST APIs | accessible interfaces | testing**
 
 I use these tools to move from a useful idea to a tested product or workflow. **[Explore the visual skills page](https://sittanbon.github.io/skills.html)**. Each skill links to public code or a clearly labeled case study.
 
 ### Selected work
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://energy.haus08.com/demo/"><img src="assets/work/innergie.jpg" alt="innergie dashboard: live power, today's cost, budget gauge and a budget warning for a sample home" width="100%" /></a>
+      <br /><strong>innergie – AI energy agent on IoT devices</strong> · <em>WBS final project, running in my home · public demo</em><br />
+      An AI agent for my own flat: n8n collectors read nine smart plugs and lamps (Shelly, WiZ, Govee), Supabase turns the readings into costs and a month-end projection, and the agent answers in the dashboard, Telegram and Siri, writes a daily insight and plans flexible devices for green-power hours. <strong>Code calculates, the LLM phrases</strong>: switching rules live in database triggers, the agent can only propose, plans need approval and every switch is logged with Undo. The plug behind the Wi-Fi router is essential and can never be switched. It brings my earlier IIoT research down to a real home.<br />
+      <a href="https://energy.haus08.com/demo/">Take the guided demo (sample data)</a> · <a href="https://github.com/SittanBon/innergie-home-energy-agent">Code and architecture</a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://bierpreis.beer/"><img src="assets/work/bierpreis.jpg" alt="Bierpreis: Munich beer-price map with venue list, price filters and district price levels" width="100%" /></a>
@@ -39,6 +47,14 @@ I use these tools to move from a useful idea to a tested product or workflow. **
       <br /><strong>Trade Fair Assistant</strong> · <em>Course project, working prototype (WBS CODING SCHOOL)</em><br />
       An n8n workflow that turns messy trade fair notes into a researched, scored lead card in the salesperson's inbox. An LLM structures the note, an AI agent researches the company with sources, and fixed rules calculate the score, four grades and next steps. It flags uncertain contacts, duplicates and possible company mix-ups, and it never e-mails the lead. Tested with fictional notes.<br />
       <a href="https://github.com/SittanBon/trade-fair-assistant">Code and test learnings</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/SittanBon/onboarding-coordinator"><img src="assets/work/onboarding-coordinator-flow.png" alt="Onboarding Coordinator: four n8n workflows – Main, Access, Communications, Watchdog – with each step marked as AI, code or human approval" width="100%" /></a>
+      <br /><strong>Onboarding Coordinator</strong> · <em>Course project, working prototype (WBS CODING SCHOOL)</em><br />
+      Four n8n workflows take an HR team from signed contract to day one and automate 24 of 34 checklist items. An Intake Agent reads the contract, code validates it and plans every task, a Comms Agent drafts the bilingual welcome, and HR, IT and the department head approve each step in Slack. When the AI raised false alarms about prompt injection and ambiguous dates, detection moved into code. Tested with fictional contracts for a fictional company.<br />
+      <a href="https://github.com/SittanBon/onboarding-coordinator">Code and test learnings</a>
     </td>
   </tr>
   <tr>
@@ -68,7 +84,7 @@ I use these tools to move from a useful idea to a tested product or workflow. **
 ### More to explore
 
 - **[Creative experiences](https://sittanbon.github.io/creative-experiences.html)**: brand communication, digital interaction and audience engagement.
-- **[Technology experience](https://sittanbon.github.io/technology-experience.html)**: IIoT research and roadmapping, academic research and hands-on prototypes.
+- **[Technology experience](https://sittanbon.github.io/technology-experience.html)**: IIoT research and roadmapping, a running home IoT agent, academic research and hands-on prototypes.
 - **[AI at Work: The Legal Layers](https://sittanbon.github.io/ai-legal-layers/)** and **[Ethical AI Now](https://sittanbon.github.io/ethical-ai-now/)**: practical resources for responsible AI use.
 
 ### How I work

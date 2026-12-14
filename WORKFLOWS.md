@@ -44,6 +44,43 @@ flowchart TD
 
 The thresholds describe Bon's stated pilot policy, including human review at exactly 75%. The case-study confidence factors and interface wireframes illustrate a possible product design; their precise weights are not claimed as pilot settings. [Read the case study](https://sittanbon.github.io/finance-ai-case-study.html).
 
+## innergie – AI energy agent on IoT devices
+
+My WBS final project, running in one household. Collectors read the devices every minute, SQL calculates usage, costs and the month-end projection, and the agent only reads and proposes. Rules in the database decide what may ever be switched; a person approves plans in the logged-in dashboard.
+
+```mermaid
+flowchart LR
+    D[Shelly plugs · WiZ and Govee lamps] --> C[n8n collectors every minute]
+    C --> DB[(Supabase: usage, costs, projection)]
+    G[Green-power forecast] --> DB
+    U[Dashboard · Telegram · Siri] --> A[Energy agent with SQL tools]
+    A -->|reads| DB
+    A -->|proposes plan| DB
+    DB --> R{Rules in triggers: switchable, ask first, daily limit, essential}
+    P[Person approves in dashboard] --> R
+    R --> S[Switch device and log with Undo]
+    DB --> N[Daily insight, budget alerts, push]
+```
+
+The daily insight is rejected if it contains a number that is not in the calculated facts. Public demo with sample data: [energy.haus08.com/demo](https://energy.haus08.com/demo/) · [Code](https://github.com/SittanBon/innergie-home-energy-agent).
+
+## Onboarding Coordinator – four n8n workflows
+
+A course project for a fictional company, tested with three fictional contracts. The AI reads and drafts; code checks, plans and decides what is late; people approve every step with an effect.
+
+```mermaid
+flowchart LR
+    A[Contract upload] --> B[Intake Agent reads PDF]
+    B --> C[Code validates fields and conflicts]
+    C --> D[HR fills gaps and approves in Slack]
+    D --> E[Record, checklist and due dates]
+    E --> F[Access: IT tickets in two waves, vendor mail allow-list]
+    E --> G[Comms Agent drafts welcome, HR approves]
+    E --> H[Daily watchdog: code finds late tasks, AI summarises]
+```
+
+[Read the workflows and test learnings](https://github.com/SittanBon/onboarding-coordinator).
+
 ## Trade Fair Assistant — public n8n workflow
 
 A course project built and tested with five fictional trade fair notes. The AI reads the note and researches the company; fixed rules in code decide the score, grade and flags. The salesperson receives the result and makes every customer contact.
